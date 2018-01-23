@@ -23,7 +23,8 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 Screenshots of Installed softwares:
 
 1. **Git Hub** ![](https://github.com/harimanasag/ASE/blob/master/ICP1/source/Github.png)
-    https://github.com/harimanasag/ASE/blob/master/ICP1/source/git%20hub%20web.PNG
+    
+    ![](https://github.com/harimanasag/ASE/blob/master/ICP1/source/git%20hub%20web.PNG)
    
    **Git shell**
 
@@ -47,3 +48,13 @@ Screenshots of Installed softwares:
 
 
    ![](https://github.com/harimanasag/ASE/blob/master/ICP1/source/Node%20and%20NPM.png)
+
+
+**Responsibilities of Team member1:**
+Installed all the mentioned softwares in the checklist in our respective systems.
+
+**Responsibilities of Team member2:**
+Installed all the mentioned softwares in the checklist in our respective systems.
+
+Please find the Wiki link of Team member2:
+https://github.com/sreenagasayana/ASE/wiki/ICP1-Installation-of-softwares
