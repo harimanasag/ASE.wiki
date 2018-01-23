@@ -13,12 +13,17 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 Screenshots of Installed softwares:
 
 1. **Git Hub** ![](https://github.com/harimanasag/ASE/blob/master/ICP1/source/Github.png)
+   
+   **Git shell**
+
+   ![](https://github.com/harimanasag/ASE/blob/master/ICP1/source/git%20shell.PNG)
 2. **Zenhub**![](https://github.com/harimanasag/ASE/blob/master/ICP1/source/ZenHub.png)
 3. **Creatly Login Page**![](https://github.com/harimanasag/ASE/blob/master/ICP1/source/Creatly%20login.png)
    **Creatly Home page**![](https://github.com/harimanasag/ASE/blob/master/ICP1/source/Creatly%20home%20page.png)
 4. **Webstorm**![](https://github.com/harimanasag/ASE/blob/master/ICP1/source/Webstorm.png)
 5. **Android Studio**
-     ![](https://github.com/harimanasag/ASE/blob/master/ICP1/source/Android%20Studio.png)
+   
+   ![](https://github.com/harimanasag/ASE/blob/master/ICP1/source/Android%20Studio.png)
 6. **Bracket**![](https://github.com/harimanasag/ASE/blob/master/ICP1/source/Brackets.png)
 7. **Ionic**
     
