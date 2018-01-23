@@ -16,7 +16,12 @@ Screenshots of Installed softwares:
 5. Android Studio
      ![](https://github.com/harimanasag/ASE/blob/master/ICP1/source/Android%20Studio.png)
 6. Bracket![](https://github.com/harimanasag/ASE/blob/master/ICP1/source/Brackets.png)
-7. Node and NPM![](https://github.com/harimanasag/ASE/blob/master/ICP1/source/Node%20and%20NPM.png)
-8. Ionic
+7. Ionic
     
 ![](https://github.com/harimanasag/ASE/blob/master/ICP1/source/Ionic.png)
+8. Node and NPM
+
+
+
+
+![](https://github.com/harimanasag/ASE/blob/master/ICP1/source/Node%20and%20NPM.png)
