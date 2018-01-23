@@ -1,7 +1,12 @@
-Name : Hari Manasa Ganganagunta
-Class Id : 5
-Mail-id : hgq2v@mail.umkc.edu
-Professor : Yung Yung Lee
+> Name : Hari Manasa Ganganagunta
+
+> Class Id : 5
+
+> Mail-id : hgq2v@mail.umkc.edu
+
+> Professor : Yung Yung Lee
+
+
 MyGithub
 
 This Repository is created for the fulfillment of course: Advanced Software Engineering CS-5551 Lab tutorials 
