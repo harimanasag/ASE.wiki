@@ -20,7 +20,7 @@ MyGithub
 
 This Repository is created for the fulfillment of course: Advanced Software Engineering CS-5551 Lab tutorials 
 
-Requirement: To create a single page application using bootstrap framework1 and the page should have two text fields that takes state code, city name and then the weather details of the city like temperature, wind, pressure, humidity etc should get displayed and this should be done using Bootstrap framework.
+**Requirement**: To create a single page application using bootstrap framework1 and the page should have two text fields that takes state code, city name and then the weather details of the city like temperature, wind, pressure, humidity etc should get displayed and this should be done using Bootstrap framework.
 
 Code is available in source folder
 Attached are the screenshots of the webpage:
