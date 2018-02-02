@@ -41,7 +41,7 @@ https://api.edamam.com/api/nutrition-data?app_id=7a77405b&app_key=35f4e4215d71be
 Screenshot of the URL link for Edamam Recipe's Service:
 ![](https://github.com/harimanasag/ASE/blob/master/ICP3/Documentation/Edamam%20code.PNG)
 
-****Watson Text to Speech URL****:
+****_Watson Text to Speech_ URL****:
 https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=46b787db-7fac-4397-882b-dcf0174d0b2e&password=xtsooNycEBHi&text=%E2%80%9CMicrosoft%E2%80%9D
 
 Screenshot of the URL link for Watson Text to Speech Service:
@@ -52,7 +52,7 @@ Screenshot of the URL link for Watson Text to Speech Service:
 * To make an application using Edamam url to display following info:Calories and Total Weight
 * To use Watson Text to speech api using the created Watson Text to speech URL to speak out the searched keyword
  Created an application which fetches the calories and total weight information upon entering any food item(say: 1 large apple).
-* * Frontend URL:
+* * Frontend GUI:
 ![](https://github.com/harimanasag/ASE/blob/master/ICP3/Documentation/FrontEndGUI.PNG)
 * * Searched for 1 large apple details:
 ![](https://github.com/harimanasag/ASE/blob/master/ICP3/Documentation/OutputScreen.PNG)
