@@ -27,7 +27,7 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 ![](https://github.com/harimanasag/ASE/blob/master/ICP4/Documentation/java%20file.png)
 
 ****Spinner feature is added in xml code****
-https://github.com/harimanasag/ASE/blob/master/ICP4/Documentation/xml%20file.png
+![](https://github.com/harimanasag/ASE/blob/master/ICP4/Documentation/xml%20file.png)
 
 **Requirement 2:**
 
