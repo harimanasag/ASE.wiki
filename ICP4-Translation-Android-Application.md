@@ -78,6 +78,7 @@ Team member1: 50% of the code
 Team member2: 50% of the code
 
 **Please find the Wiki link of Team member2:**
+
 https://github.com/sreenagasayana/ASE/wiki/ICP4---Translation-app
 
 **References:**
