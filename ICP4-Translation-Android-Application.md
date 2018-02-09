@@ -24,7 +24,7 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 
 ****Changed the login username and password validation to my name and password:****
 
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%2010.00.52%20AM.png)
+![](https://github.com/harimanasag/ASE/blob/master/ICP4/Documentation/login%20name%20and%20pwd.png)
 
 
 **Requirement 2:**
