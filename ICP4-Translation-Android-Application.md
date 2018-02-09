@@ -24,8 +24,10 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 
 ****Changed the login username and password validation to my name and password:****
 
-![](https://github.com/harimanasag/ASE/blob/master/ICP4/Documentation/login%20name%20and%20pwd.png)
+![](https://github.com/harimanasag/ASE/blob/master/ICP4/Documentation/java%20file.png)
 
+****Spinner feature is added in xml code****
+https://github.com/harimanasag/ASE/blob/master/ICP4/Documentation/xml%20file.png
 
 **Requirement 2:**
 
@@ -38,32 +40,32 @@ URL : https://translate.yandex.net/api/v1.5/tr.json/translate?"+"key=trnsl.1.1.2
 ****Step1:****
 ****Created login page with my own login name and password****
 
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.38.02%20AM.png)
+![](https://github.com/harimanasag/ASE/blob/master/ICP4/Documentation/login%20page.png)
 
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.44.19%20AM.png)
+![](https://github.com/harimanasag/ASE/blob/master/ICP4/Documentation/login%20name%20and%20pwd.png)
 
 ****Step2:****
 ****Error displaying when invalid username and password are entered:****
 
-****When no username and password was entered:****
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.45.46%20AM.png)
+****When no username and no password was entered:****
+![](https://github.com/harimanasag/ASE/blob/master/ICP4/Documentation/Error%201.png)
 
 ****When no password is entered:****
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.46.08%20AM.png)
+![](https://github.com/harimanasag/ASE/blob/master/ICP4/Documentation/Error%202.png)
 
 ****When no username is entered:****
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.46.27%20AM.png)
+![](https://github.com/harimanasag/ASE/blob/master/ICP4/Documentation/Error%203.png)
 
 ****When invalid username and password is entered:****
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.46.53%20AM.png)
+![](https://github.com/harimanasag/ASE/blob/master/ICP4/Documentation/Error%204.png)
 
 ****Step3:****
 ****Translation Activity****
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.44.38%20AM.png)
+![](https://github.com/harimanasag/ASE/blob/master/ICP4/Documentation/translate%20page.png)
 
 ****Source language:English****
 ****Translated Language: Telugu****
-![](https://github.com/sreenagasayana/ASE/blob/master/ICP4/Documentation/Screenshots_ICP4/Screen%20Shot%202018-02-09%20at%208.45.12%20AM.png)
+![](https://github.com/harimanasag/ASE/blob/master/ICP4/Documentation/output%20page.png)
 
 * Code is available in source folder
 
