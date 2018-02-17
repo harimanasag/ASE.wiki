@@ -35,6 +35,10 @@ Once the display location option is selected, user can be able to view his locat
 Please find the screenshot below:
 ![](https://github.com/harimanasag/ASE/blob/master/ICP5/Documentation/Location.png)
 
+**Responsibilities:**                                                                                    
+Team member1: Worked on Location part of the code                                                                 
+Team member2: Worked on Marker part of the code                                                                     
+
 **ICP5 part2**                                                         
 Bringing virtual Reality to Android Developments                                                           
 Cloned the GVR SDK from the gvr-android-sdkGitHub repository by running the following command:
@@ -55,7 +59,11 @@ Finally, achieved the required output:
 ![](https://github.com/harimanasag/ASE/blob/master/ICP5/Documentation/Emulator.png)
 
 * Code is available in source folder                                                                           
-* Screenshots are available in documentation folder                                                                  
+* Screenshots are available in documentation folder        
+
+**Responsibilities**                                                                                                                                        
+Team member1: Accomplished the task of bringing on virtual reality to Android Development on our respective systems.           
+Team member2: Accomplished the task of bringing on virtual reality to Android Development on our respective systems.       
 
 **References**                                                       
 Source Code 5-1
