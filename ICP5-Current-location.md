@@ -22,11 +22,11 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 
 This Repository is created for Lab Assignment submission of Team2-2
 
+**ICP5 part1**                                                                             
 **Objective:**                                                                          
 To display user's current location along with latitude and longitude details with a marker point, once the display location button is clicked.
 
-**Description:**                                                                                         
-**ICP5 part1**                                                                                                 
+**Description:**                                                                                                                                                                                         
 We have modified the provided source code and created our homepage of the application.
 Please find the screenshot of the homepage below:
 ![](https://github.com/harimanasag/ASE/blob/master/ICP5/Documentation/Homepage.png)
@@ -61,11 +61,14 @@ Finally, achieved the required output:
 * Code is available in source folder                                                                           
 * Screenshots are available in documentation folder        
 
-**Responsibilities**                                                                                                                                        
+**Responsibilities**                                                                                                                                                                                                                         
 Team member1: Accomplished the task of bringing on virtual reality to Android Development on our respective systems.           
-Team member2: Accomplished the task of bringing on virtual reality to Android Development on our respective systems.       
+Team member2: Accomplished the task of bringing on virtual reality to Android Development on our respective systems. 
 
-**References**                                                       
+Please find the Wiki link of Team member2:                                                                       
+https://github.com/sreenagasayana/ASE/wiki/ICP5-Display-Location
+
+**References**                                                                                                                                   
 Source Code 5-1
 Source Code 5-2                                                               
 https://developer.android.com/guide/topics/location/strategies.html                                              
