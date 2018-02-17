@@ -22,27 +22,27 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 
 This Repository is created for Lab Assignment submission of Team2-2
 
-**Objective:**
+**Objective:**                                                                          
 To display user's current location along with latitude and longitude details with a marker point, once the display location button is clicked.
 
-**Description:**
-**ICP5 part1**
+**Description:**                                                                                         
+**ICP5 part1**                                                                                                 
 We have modified the provided source code and created our homepage of the application.
 Please find the screenshot of the homepage below:
 ![](https://github.com/harimanasag/ASE/blob/master/ICP5/Documentation/Homepage.png)
 
-Once the display location option is selected, user can be able to view his location along with latitude and longitude details with a marker point. 
+Once the display location option is selected, user can be able to view his location along with latitude and longitude details with a marker point.                                                                    
 Please find the screenshot below:
 ![](https://github.com/harimanasag/ASE/blob/master/ICP5/Documentation/Location.png)
 
-**ICP5 part2**
-Bringing virtual Reality to Android Developments
+**ICP5 part2**                                                         
+Bringing virtual Reality to Android Developments                                                           
 Cloned the GVR SDK from the gvr-android-sdkGitHub repository by running the following command:
-gitclone https://github.com/googlevr/gvr-android-sdk.git
-Screenshot for the above action:
+gitclone https://github.com/googlevr/gvr-android-sdk.git                                                  
+Screenshot for the above action:                                                                                  
 ![](https://github.com/harimanasag/ASE/blob/master/ICP5/Documentation/Terminal.png)
 
-Created new modules for Common, Commonwidget, videowidget and can be seen in the below screenshot:
+Created new modules for Common, Commonwidget, videowidget and can be seen in the below screenshot:            
 ![](https://github.com/harimanasag/ASE/blob/master/ICP5/Documentation/common%2C%20commonwidget%2C%20videowidget.png)
 
 Added common, commonwidget, videowidget, exoplayer to the compiler in build.gradle (app) and synced them.
@@ -54,10 +54,10 @@ Created layoutfile naming content_main.xml:
 Finally, achieved the required output:
 ![](https://github.com/harimanasag/ASE/blob/master/ICP5/Documentation/Emulator.png)
 
-* Code is available in source folder
-* Screenshots are available in documentation folder
+* Code is available in source folder                                                                           
+* Screenshots are available in documentation folder                                                                  
 
-**References**
+**References**                                                                    
 https://developer.android.com/guide/topics/location/strategies.html                                              
 https://stackoverflow.com/questions/33415033/getting-current-location-in-android-studio-app                           
 https://stackoverflow.com/questions/2227292/how-to-get-latitude-and-longitude-of-the-mobile-device-in-android            
