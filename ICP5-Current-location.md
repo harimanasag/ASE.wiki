@@ -69,8 +69,8 @@ Please find the Wiki link of Team member2:
 https://github.com/sreenagasayana/ASE/wiki/ICP5-Display-Location
 
 **References**                                                                                                                                   
-Source Code 5-1
-Source Code 5-2                                                               
+Source Code 5-1                                                                                                       
+Source Code 5-2                                                                                                                                                                       
 https://developer.android.com/guide/topics/location/strategies.html                                              
 https://stackoverflow.com/questions/33415033/getting-current-location-in-android-studio-app                           
 https://stackoverflow.com/questions/2227292/how-to-get-latitude-and-longitude-of-the-mobile-device-in-android            
