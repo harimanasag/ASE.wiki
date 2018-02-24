@@ -20,7 +20,7 @@ MyGithub
 
 This Repository is created for the fulfillment of course: Advanced Software Engineering CS-5551 Lab tutorials
 
-**Task for ICP6**
+**Task for ICP6:**                                                                                
 _Create a simple ionic application using any of the ionic templates_                                        
 
 **Requirement 1:**                                                                                                                                          
