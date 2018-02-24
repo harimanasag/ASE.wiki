@@ -60,7 +60,7 @@ Please find the screen shot below:
 
 **Conclusion**                                                                      
 We have made changes in the template to display login page and registration page
-Please find the screen shots below:                                                      
+Please find the screen shots below:                                                                                                                        
 ![](https://github.com/harimanasag/ASE/blob/master/ICP6/Documentation/Signin%20page.PNG)
 
 ![](https://github.com/harimanasag/ASE/blob/master/ICP6/Documentation/Registration.PNG)
