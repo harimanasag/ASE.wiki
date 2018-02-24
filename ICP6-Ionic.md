@@ -36,7 +36,7 @@ Please find the screen shot below:
 
 **Requirement 2:**                                                                                            
 Created first ionic app with the app name myapp.                                            
-App is created with the command : __ionic start myapp blank_                                               
+App is created with the command : _ionic start myapp blank_                                               
 Please find the screen shot below:                                                              
 ![](https://github.com/harimanasag/ASE/blob/master/ICP6/Documentation/myapp%20creation.PNG)
 
