@@ -20,6 +20,21 @@ MyGithub
 
 This Repository is created for the fulfillment of course: Advanced Software Engineering CS-5551 Lab tutorials
 
+_**Create a simple ionic application using any of the ionic templates**_
+Requirement 1:
+_**Ionic installation**_
+Prerequisites: Installation of node and npm
+We have installed both node and npm successfully as part of ICP 1.
+As part of ICP 6 we have installed ionic and cordova through command prompt.
+Please find the screen shot below:
+![](https://github.com/harimanasag/ASE/blob/master/ICP6/Documentation/Ionic%20install.PNG)
+
+![](https://github.com/harimanasag/ASE/blob/master/ICP6/Documentation/Ionic%20cordova%20install.PNG)
+Requirement 2:
+
+Requirement 3:
+
+
 * Code is available in source folder
 * Screenshots are available in documentation folder
 
