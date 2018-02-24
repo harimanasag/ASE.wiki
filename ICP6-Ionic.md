@@ -38,27 +38,27 @@ App is created with the command : ionic start myapp blank
 Please find the screen shot below:
 ![](https://github.com/harimanasag/ASE/blob/master/ICP6/Documentation/myapp%20creation.PNG)
 
-**Requirement 3:**                                                                                                    
+**Requirement 3:**                                                                                                                                                              
 Cordova  stores the plugins  that you  add  to your project.
 Plugins  are added  by  the  command: ionic plugin add {plugin}
 Please fins the screen shot below:
 ![](https://github.com/harimanasag/ASE/blob/master/ICP6/Documentation/plugin.PNG)
 
-**Requirement 4:**                                                                           
+**Requirement 4:**                                                                                                                                                                        
 Created two file home and registration files in Brackets
 ![](https://github.com/harimanasag/ASE/blob/master/ICP6/Documentation/home%20page.PNG)
 
 ![](https://github.com/harimanasag/ASE/blob/master/ICP6/Documentation/Registration%20code.PNG)
 
-**Requirement 5**
+**Requirement 5**                                                                    
 Run the app in the generated ionic application folder (myapp folder)
-Application will run with the command : ionic serve
-Please find the screen shot below:
+Application will run with the command : ionic serve                                 
+Please find the screen shot below:                                                             
 ![](https://github.com/harimanasag/ASE/blob/master/ICP6/Documentation/myapp%20output.PNG)
 
-**Conclusion**
+**Conclusion**                                                                      
 We have made changes in the template to display login page and registration page
-Please find the screen shots below:
+Please find the screen shots below:                                                      
 ![](https://github.com/harimanasag/ASE/blob/master/ICP6/Documentation/Signin%20page.PNG)
 
 ![](https://github.com/harimanasag/ASE/blob/master/ICP6/Documentation/Registration.PNG)
