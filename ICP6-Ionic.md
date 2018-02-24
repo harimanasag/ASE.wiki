@@ -75,4 +75,9 @@ Team member2: Installation of ionic, creation of login and registration pages in
 **Please find the Wiki link of Team member2:**
 
 
-**References:**
+**References:**                                                                         
+https://ionicframework.com/docs/intro/installation/                                                                                       
+https://ionicframework.com/docs/intro/tutorial/                                              
+https://ionicframework.com/docs/intro/installation/                                                    
+https://www.youtube.com/watch?v=vPOF_DJJeF0                                                                     
+https://www.youtube.com/watch?v=VUqyImSCvzQ&t=53s                                                        
