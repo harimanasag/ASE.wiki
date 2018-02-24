@@ -51,9 +51,9 @@ Created two file home and registration files in Brackets
 ![](https://github.com/harimanasag/ASE/blob/master/ICP6/Documentation/Registration%20code.PNG)
 
 **Requirement 5**                                                                    
-Run the app in the generated ionic application folder (myapp folder)
+Run the app in the generated ionic application folder (myapp folder)                                      
 Application will run with the command : ionic serve                                 
-Please find the screen shot below:                                                             
+Please find the screen shot below:                                                                                                           
 ![](https://github.com/harimanasag/ASE/blob/master/ICP6/Documentation/myapp%20output.PNG)
 
 **Conclusion**                                                                      
