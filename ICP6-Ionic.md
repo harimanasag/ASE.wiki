@@ -73,7 +73,7 @@ Team member1: Installation of ionic, creation of login and registration pages in
 Team member2: Installation of ionic, creation of login and registration pages in respective systems
 
 **Please find the Wiki link of Team member2:**
-
+https://github.com/sreenagasayana/ASE/wiki/ICP6---Ionic
 
 **References:**                                                                         
 https://ionicframework.com/docs/intro/installation/                                                                                       
