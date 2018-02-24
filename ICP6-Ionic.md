@@ -32,18 +32,18 @@ Please find the screen shot below:
 
 ![](https://github.com/harimanasag/ASE/blob/master/ICP6/Documentation/Ionic%20cordova%20install.PNG)
 
-**Requirement 2:**
+**Requirement 2:**                                                                                            
 Created first ionic app with the app name myapp.
 App is created with the command : ionic start myapp blank
 Please find the screen shot below:
 
 
-**Requirement 3:**
+**Requirement 3:**                                                                                                    
 Cordova  stores the plugins  that you  add  to your project.
 Plugins  are added  by  the  command: ionic plugin add {plugin}
 Please fins the screen shot below:
 
-**Requirement 4:**
+**Requirement 4:**                                                                                              
 * Code is available in source folder
 * Screenshots are available in documentation folder
 
