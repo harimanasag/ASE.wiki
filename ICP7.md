@@ -63,8 +63,8 @@ Please find the screen shots below:
 * Screenshots are available in documentation folder
 
 **Responsibilities**                                                                                     
-Team member1: Installation of ionic, creation of login and registration pages in respective systems
-Team member2: Installation of ionic, creation of login and registration pages in respective systems
+Team member1: Activated firebase account and worked on code in respective systems.
+Team member2: Activated firebase account and worked on code in respective systems.
 
 **Please find the Wiki link of Team member2:**                                                                  
 https://github.com/sreenagasayana/ASE/wiki/ICP7
