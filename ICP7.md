@@ -21,11 +21,11 @@ MyGithub
 This Repository is created for the fulfillment of course: Advanced Software Engineering CS-5551 Lab tutorials
 
 **Task for ICP7:**                                                                                
-_1.Create your own firebase account enable authentication using email and password                                      
-2.Make changes to the code to save image to the users respective account such that when he login again it shoulddisplay the previously stored images_                                        
+_**1.Create your own firebase account enable authentication using email and password                                      **
+**2.Make changes to the code to save image to the users respective account such that when he login again it shoulddisplay the previously stored images**_                                        
 
 **Requirement 1:**             
-Creation of firebase account.                                     
+> Creation of firebase account.                                     
 Created a new project in https://console.firebase.google.com for firebase account and started authentication and database rights.
 
 Please find the screen shots below:                                                            
