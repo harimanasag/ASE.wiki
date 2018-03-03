@@ -21,18 +21,21 @@ MyGithub
 This Repository is created for the fulfillment of course: Advanced Software Engineering CS-5551 Lab tutorials
 
 **Task for ICP7:**                                                                                
-_**1.Create your own firebase account enable authentication using email and password                                      **
-**2.Make changes to the code to save image to the users respective account such that when he login again it shoulddisplay the previously stored images**_                                        
+_**1.Create your own firebase account enable authentication using email and password                                         
+2.Make changes to the code to save image to the users respective account such that when he login again it should display the previously stored images**_   
 
-**Requirement 1:**             
-> Creation of firebase account.                                     
-Created a new project in https://console.firebase.google.com for firebase account and started authentication and database rights.
+***
+                                     
+**Requirement 1:**                                                                        
+Creation of firebase account.                                     
+Created a new project in `https://console.firebase.google.com` for firebase account and started authentication and database rights.
 
 Please find the screen shots below:                                                            
 ![](https://github.com/harimanasag/ASE/blob/master/ICP7/Documentation/firebase%20db.PNG)
 
 ![](https://github.com/harimanasag/ASE/blob/master/ICP7/Documentation/signin%20in%20firebase.PNG)
 
+**Requirement 2:**                                                                                   
 Generated web based keys in fire base:                                                           
 ![](https://github.com/harimanasag/ASE/blob/master/ICP7/Documentation/Firebase%20keys.PNG)
 
@@ -63,3 +66,6 @@ Team member2: Installation of ionic, creation of login and registration pages in
 https://github.com/sreenagasayana/ASE/wiki/ICP7
 
 **References:** 
+https://www.youtube.com/watch?v=37cYKFLbW_U                                                                    
+Source code 7                                                                                                
+Tutorial 7                                                                                                     
