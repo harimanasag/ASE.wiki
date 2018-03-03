@@ -20,10 +20,25 @@ MyGithub
 
 This Repository is created for the fulfillment of course: Advanced Software Engineering CS-5551 Lab tutorials
 
-**Task for ICP6:**                                                                                
-_Create a simple ionic application using any of the ionic templates_                                        
+**Task for ICP7:**                                                                                
+_1.Create your own firebase account enable authentication using email and password                                      
+2.Make changes to the code to save image to the users respective account such that when he login again it shoulddisplay the previously stored images_                                        
 
 **Requirement 1:**             
+Creation of firebase account.                                     
+Created a new project in https://console.firebase.google.com for firebase account and started authentication and database rights.
+
+Please find the screen shots below:                                                            
+![](https://github.com/harimanasag/ASE/blob/master/ICP7/Documentation/firebase%20db.PNG)
+
+![](https://github.com/harimanasag/ASE/blob/master/ICP7/Documentation/signin%20in%20firebase.PNG)
+
+Generated web based keys in fire base:                                                           
+![](https://github.com/harimanasag/ASE/blob/master/ICP7/Documentation/Firebase%20keys.PNG)
+
+Added the angular.min.js,  firebase.js, angularfire.min.js script tags and fire base keys in our code index.html in order to storage the data in the account.                                                           
+![](https://github.com/harimanasag/ASE/blob/master/ICP7/Documentation/index%20html%20key.PNG)
+
 
 
 
