@@ -67,7 +67,7 @@ Team member2: Installation of ionic, creation of login and registration pages in
 **Please find the Wiki link of Team member2:**                                                                  
 https://github.com/sreenagasayana/ASE/wiki/ICP7
 
-**References:** 
+**References:**                                                                                               
 https://www.youtube.com/watch?v=37cYKFLbW_U                                                                    
 Source code 7                                                                                                
 Tutorial 7                                                                                                     
