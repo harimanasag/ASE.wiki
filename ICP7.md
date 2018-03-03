@@ -39,8 +39,18 @@ Generated web based keys in fire base:
 Added the angular.min.js,  firebase.js, angularfire.min.js script tags and fire base keys in our code index.html in order to storage the data in the account.                                                           
 ![](https://github.com/harimanasag/ASE/blob/master/ICP7/Documentation/index%20html%20key.PNG)
 
+Executed the code in the command promt and obtained respective output.
+Please find the screen shots below:
 
+![](https://github.com/harimanasag/ASE/blob/master/ICP7/Documentation/commands.PNG)
 
+![](https://github.com/harimanasag/ASE/blob/master/ICP7/Documentation/android%20run.PNG)
+
+![](https://github.com/harimanasag/ASE/blob/master/ICP7/Documentation/login%20page.PNG)
+
+![](https://github.com/harimanasag/ASE/blob/master/ICP7/Documentation/login%20page.jpeg)
+
+![](https://github.com/harimanasag/ASE/blob/master/ICP7/Documentation/output%20page.jpeg)
 
 * Code is available in source folder
 * Screenshots are available in documentation folder
