@@ -57,6 +57,8 @@ Please find the screen shots below:
 
 ![](https://github.com/harimanasag/ASE/blob/master/ICP7/Documentation/output%20page.jpeg)
 
+![](https://github.com/harimanasag/ASE/blob/master/ICP7/Documentation/output.PNG)
+
 * Code is available in source folder
 * Screenshots are available in documentation folder
 
