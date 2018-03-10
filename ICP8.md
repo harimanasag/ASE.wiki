@@ -45,7 +45,25 @@ Below screen shot is the json URL (by passing generated key values)
 
 ***
 
+Created an Index.html page (UI page), which displays the desired recipe output.
 
+![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/Index%20page.PNG) 
+
+***
+
+Provided 2 validations as follows:
+
+1. Fields cannot be empty.
+
+![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/No%20empty%20feild.PNG)
+
+2. Invalid input.
+
+![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/No%20empty%20feild.PNG)
+
+***
+
+![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/output.PNG)
 
 * Code is available in source folder                                            
 * Screenshots are available in documentation folder                                          
