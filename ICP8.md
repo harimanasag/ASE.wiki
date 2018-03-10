@@ -32,6 +32,15 @@ Our project is based on Smart shopping - Food
 
 `https://developer.edamam.com/admin/applications` - generated a key in developer.edamam.com
 
+![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/developer%20edamam.PNG)
+
+![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/developer%20edamam%202.PNG)
+
+***
+Take a screen shot is the json URL by passing generated key values
+
+![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/edamam%20url.PNG)
+
 
 
 * Code is available in source folder                                            
