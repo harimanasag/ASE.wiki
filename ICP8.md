@@ -65,7 +65,7 @@ Created an Index.html page (UI page), which displays the desired recipe output.
 
 2. Invalid input.
 
-![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/No%20empty%20feild.PNG)
+![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/invalid%20search.PNG)
 
 ***
 Output of the web page on valid input.
