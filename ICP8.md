@@ -27,6 +27,11 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 2.REST calling should be on the server side and parse the data to the frontend                              
 
 ***
+**Requirement 1**
+Our project is based on Smart shopping - Food
+
+`https://developer.edamam.com/admin/applications` - generated a key in developer.edamam.com
+
 
 
 * Code is available in source folder                                            
