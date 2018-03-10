@@ -23,11 +23,12 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 ***
 
 **Task for ICP8:**                                           
-1.Use your project's specific web service and display relevant results (make sure you justify to TA)                 
-2.REST calling should be on the server side and parse the data to the frontend                              
+1. Use your project's specific web service and display relevant results (make sure you justify to TA)                 
+2. REST calling should be on the server side and parse the data to the frontend                              
 
 ***
-**Requirement 1**
+
+**Requirement 1**                                                                          
 Our project is based on Smart shopping - Food
 
 `https://developer.edamam.com/admin/applications` - generated a key in developer.edamam.com
@@ -37,7 +38,8 @@ Our project is based on Smart shopping - Food
 ![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/developer%20edamam%202.PNG)
 
 ***
-Take a screen shot is the json URL by passing generated key values
+
+Below screen shot is the json URL (by passing generated key values)
 
 ![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/edamam%20url.PNG)
 
