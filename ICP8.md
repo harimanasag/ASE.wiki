@@ -22,16 +22,16 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 
 ***
 
-**Task for ICP8:**                                           
-1. Use your project's specific web service and display relevant results (make sure you justify to TA)                 
-2. REST calling should be on the server side and parse the data to the frontend                              
+**Task for ICP8:**                                              
+1. Use your project's specific web service and display relevant results (make sure you justify to TA)                       
+2. REST calling should be on the server side and parse the data to the frontend                                           
 
 ***
 
-**Requirement 1**                                                                          
-Our project is based on Smart shopping - Food
+**Requirement 1**                                                                                             
+Our project is based on Smart shopping - Food                                                         
 
-`https://developer.edamam.com/admin/applications` - generated a key in developer.edamam.com
+`https://developer.edamam.com/admin/applications` - generated a key in developer.edamam.com           
 
 ![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/developer%20edamam.PNG)
 
@@ -39,19 +39,19 @@ Our project is based on Smart shopping - Food
 
 ***
 
-Below screen shot is the json URL (by passing generated key values)
-
+Below screen shot is the json URL (by passing generated key values)                                      
+ 
 ![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/edamam%20url.PNG)
 
 ***
 
-**Requirement 2**                                                                 
-REST calling should be on the server side and parse the data to the frontend 
-Created a server with a port number 8081. Below is the snippet of server.js code                                          
+**Requirement 2**                                                                              
+REST calling should be on the server side and parse the data to the frontend                                    
+Created a server with a port number 8081. Below is the snippet of server.js code                                                                    
 ![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/server%20js.PNG)
 
-Executed the code in the command prompt and obtained respective output. Please find the screen shots below:
-
+Executed the code in the command prompt and obtained respective output. Please find the screen shots below:           
+ 
 ![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/command%20prompt.PNG)
 
 ***
@@ -78,19 +78,19 @@ Below is the snippet of app.js code.
 ![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/invalid%20search.PNG)
 
 ***
-Output of the web page on valid input.
+Output of the web page on valid input.                                                               
 ![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/output.PNG)
 
-* Code is available in source folder                                            
-* Screenshots are available in documentation folder                                          
+* Code is available in source folder                                                                                        
+* Screenshots are available in documentation folder                                                                                             
 
-**Responsibilities**                                                                                                                                       
+**Responsibilities**                                                                                                                                                                  
 Team member 1: Activated recipe account and worked on code in respective systems.          
 Team member 2: Activated recipe account and worked on code in respective systems.             
 
-**Please find the Wiki link of Team member2:**                                                                                                             
-https://github.com/sreenagasayana/ASE/wiki/ICP8
+**Please find the Wiki link of Team member2:**                                                                                                                                                 
+https://github.com/sreenagasayana/ASE/wiki/ICP8                                            
 
-**References:**                                                               
-Source code 8                                                                                                                                      
-Tutorial 8   
+**References:**                                                                                           
+Source code 8                                                                                                                                                                                           
+Tutorial 8                                                           
