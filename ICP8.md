@@ -46,7 +46,10 @@ Below screen shot is the json URL (by passing generated key values)
 ***
 
 **Requirement 2**                                                                 
-REST calling should be on the server side and parse the data to the frontend                                         
+REST calling should be on the server side and parse the data to the frontend 
+Created a server with a port number 8081. Below is the snippet of server.js code                                          
+![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/server%20js.PNG)
+
 Executed the code in the command prompt and obtained respective output. Please find the screen shots below:
 
 ![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/command%20prompt.PNG)
@@ -56,7 +59,14 @@ Created an Index.html page (UI page), which displays the desired recipe output.
 
 ![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/Index%20page.PNG) 
 
+Below is the snippet of Index.html code 
+![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/index%20html.PNG)
+
 ***
+
+Below is the snippet of app.js code.
+![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/app%20js.PNG)
+
 **Provided 2 validations as follows:**
 
 1. Fields cannot be empty.
