@@ -23,6 +23,10 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 ***
 
 **Task for ICP8:**                                           
+1.Use your project's specific web service and display relevant results (make sure you justify to TA)                 
+2.REST calling should be on the server side and parse the data to the frontend                              
+
+***
 
 
 * Code is available in source folder                                            
@@ -33,7 +37,7 @@ Team member 1: Activated recipe account and worked on code in respective systems
 Team member 2: Activated recipe account and worked on code in respective systems.             
 
 **Please find the Wiki link of Team member2:**                                                                                                             
-https://github.com/sreenagasayana/ASE/wiki/ICP7
+https://github.com/sreenagasayana/ASE/wiki/ICP8
 
 **References:**                                                               
 Source code 8                                                                                                                                      
