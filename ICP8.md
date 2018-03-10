@@ -45,6 +45,13 @@ Below screen shot is the json URL (by passing generated key values)
 
 ***
 
+**Requirement 2**                                                                 
+REST calling should be on the server side and parse the data to the frontend 
+Executed the code in the command prompt and obtained respective output. Please find the screen shots below:
+
+![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/command%20prompt.PNG)
+
+***
 Created an Index.html page (UI page), which displays the desired recipe output.
 
 ![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/Index%20page.PNG) 
@@ -62,7 +69,7 @@ Provided 2 validations as follows:
 ![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/No%20empty%20feild.PNG)
 
 ***
-
+Output of the web page on valid input.
 ![](https://github.com/harimanasag/ASE/blob/master/ICP8/Documentation/output.PNG)
 
 * Code is available in source folder                                            
