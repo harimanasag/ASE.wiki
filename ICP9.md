@@ -67,25 +67,24 @@ Please find the screenshots below.
 ***
 
 **Code snippet of connecting to mongodb**
-![](https://github.com/harimanasag/ASE/blob/master/ICP9/Documentation/code%20mongoDBconnection.PNG)
+![](https://github.com/harimanasag/ASE/blob/master/ICP9/Documentation/code%20mongoDBconnection.PNG)                  
 
 ***
 
-**Inserted Data to MongoDB using NodeJS**
-Code snippet
+**Inserted Data to MongoDB using NodeJS**                                                        
+Code snippet                                                                                 
 ![](https://github.com/harimanasag/ASE/blob/master/ICP9/Documentation/code%20mongoInsert%20js.PNG)
 
 Executed the code in command prompt, respective screen shot is placed below:
 ![](https://github.com/harimanasag/ASE/blob/master/ICP9/Documentation/ouput%20MongoInsert.PNG)
 
-Inserted records in Mlab
+Inserted records in Mlab                                               
 ![](https://github.com/harimanasag/ASE/blob/master/ICP9/Documentation/output%20mlab%20com.PNG)
 
 ***
 
-**Retrieving Data based on mobileNumber**
-
-Code snippet
+**Retrieving Data based on mobileNumber**                                                           
+Code snippet                                                                                                                 
 ![](https://github.com/harimanasag/ASE/blob/master/ICP9/Documentation/code%20mongoRetrieve.PNG)
 
 Printed the output using console.log. Please find the output in below screenshot
