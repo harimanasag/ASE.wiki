@@ -23,7 +23,26 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 ***
 
 **Task for ICP9:**                                              
+1.Create a new collection (database table) in your Mlab account and add a user                                       
+2.Create a document and insert in to the database, the document should have fields as User ID, First Name, Last Name, Mobile Number and City                                                              
+3.Perform a search on the database using the phone number and display the results.                       
 
+***
+
+**Configuration of mongoDB**                                     
+Installed the following modules respectively.
+
+`npm install mongodb
+
+npm install assert
+
+npm install body-parser --save
+
+npm install cors
+
+npm install express --save
+
+`          
 
 * Code is available in source folder                                                                                        
 * Screenshots are available in documentation folder                                                                                             
