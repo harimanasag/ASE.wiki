@@ -32,17 +32,15 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 **Configuration of mongoDB**                                     
 Installed the following modules respectively.
 
-`npm install mongodb
+`npm install mongodb`
 
-npm install assert
+`npm install assert`
 
-npm install body-parser --save
+``npm install body-parser --save`
 
-npm install cors
+`npm install cors`
 
-npm install express --save
-
-`          
+`npm install express --save`          
 
 * Code is available in source folder                                                                                        
 * Screenshots are available in documentation folder                                                                                             
