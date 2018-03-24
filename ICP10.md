@@ -23,3 +23,21 @@ This Repository is created for the fulfillment of course: Advanced Software Engi
 ***
 
 **Task for ICP10:**
+Change the webservice needed for your project and deploy it to cloud.
+
+***
+
+
+* Code is available in source folder                                                                                                                                       
+* Screenshots are available in documentation folder                                                                                                                  
+
+**Responsibilities**                                                                                                                                                                     
+Team member 1: Activated recipe account and worked on code in respective systems.                                   
+Team member 2: Activated recipe account and worked on code in respective systems.                             
+
+**Please find the Wiki link of Team member2:**                                                                                                                                                                                         
+https://github.com/sreenagasayana/ASE/wiki/ICP-10                                                                                                
+
+**References:**                                                                                                                               
+Source code 10                                                                                                                                                                                                                                          
+Tutorial 10
