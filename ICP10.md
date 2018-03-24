@@ -27,6 +27,14 @@ Change the webservice needed for your project and deploy it to cloud.
 
 ***
 
+Logged in to `www.heroku.com` and installed `https://devcenter.heroku.com/articles/heroku-cli#download-and-install` for accessing Heroku Command Line Interface (CLI).
+
+Installed heroku on winsows in command prompt with the following command
+`install –g heroku-cli`
+Please find the screen shot below:
+![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/install%20heroku%20cmd.PNG)
+
+
 
 * Code is available in source folder                                                                                                                                       
 * Screenshots are available in documentation folder                                                                                                                  
