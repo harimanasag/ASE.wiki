@@ -56,7 +56,7 @@ Used the following command for deploying the Heroku Application.
 
 `heroku create`
 
-`git push --set-upstream https://serene-scrubland-29493.herokuapp.com/ master`
+`git push --set-upstream https://git.heroku.com/blooming-meadow-33075.git master`
 
 please find the screen shots below:
 ![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/git%20init.PNG)
