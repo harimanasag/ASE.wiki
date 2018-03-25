@@ -64,8 +64,6 @@ please find the screen shots below:
 
 ![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/git%20add.PNG)
 
-![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/heroku%20create.PNG)
-
 ![](https://github.com/harimanasag/ASE/blob/master/ICP10/Documentation/output%20command%20prompt.PNG)
 
 Once the code is pushed to the could, we can access the webpage from the dashboard or with the url generated.
